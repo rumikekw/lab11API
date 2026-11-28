@@ -1,0 +1,6 @@
+@rumiAPİ_HostAddress = http://localhost:5291
+
+GET {{rumiAPİ_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
